@@ -4,29 +4,32 @@
 
 [全部发行版](https://github.com/gucheng212/firefly-enig-pcb/releases) · [下载 V4 工程](https://github.com/gucheng212/firefly-enig-pcb/releases/download/v4.0.0/Firefly_V4.epro) · [下载 V4S 工程](https://github.com/gucheng212/firefly-enig-pcb/releases/download/v4.0.1/Firefly_V4S.epro) · [V2 概念图](流萤_正反面概念图_V2.png)
 
-![V4 正反面工程回读预览](Firefly_V4/Firefly_V4_preview.png)
+## 四版正反面对比
 
-## 选择版本
+每张图左侧是流萤正面，右侧是萨姆背面。点击图片查看原图，点击版本名下载工程和分层资料。
 
-四版采用相同的板框、孔槽、台词与图案轮廓。点击版本名可获取单独的 `.epro` 工程或带分层文件的完整资料包。预览图由工程矢量轮廓合成，金属反光与油墨颜色以实物为准。
+| [V4 · 金色人像与战甲](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.0) | [V4S · 低沉金人像版](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.1) |
+| :---: | :---: |
+| [![V4 正反面，金色主发束、脸部和战甲](Firefly_V4/Firefly_V4_preview.png)](Firefly_V4/Firefly_V4_preview.png) | [![V4S 正反面，金色脸部和电路翼，白色后发与背甲](Firefly_V4S/Firefly_V4S_preview.png)](Firefly_V4S/Firefly_V4S_preview.png) |
+| 金色突出主发束、脸部与战甲 · **37.62%** | 保留金色脸部，后发和大部分背甲改白 · **18.79%** |
 
-| 版本 | 沉金分配 | 正面 | 背面 | 合计 ÷ 单面净面积 | 资料 |
-| --- | --- | ---: | ---: | ---: | --- |
-| [V4](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.0) | 金色人物主发束、面部和手部，背面突出头盔与装甲 | 19.26% | 18.36% | 37.62% | [图层与说明](Firefly_V4/) |
-| [V4S](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.1) | 保留金色人像与电路翼，后发及大部分背甲改为白丝印 | 14.20% | 4.60% | 18.79% | [图层与说明](Firefly_V4S/) |
-| [V3](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v3.0.0) | 白色人像，金色夜景、衣饰与机械翼 | 9.50% | 8.60% | 18.10% | [预览](Firefly_V3/Firefly_V3_preview.png) |
-| [V2](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v2.0.0) | 初版工程，大面积金色人物和边框 | 31.35% | 12.59% | 43.94% | [预览](Firefly_V2/Firefly_V2_preview.png) |
+| [V2 · 大面积沉金初版](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v2.0.0) | [V3 · 白发与金色夜景](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v3.0.0) |
+| :---: | :---: |
+| [![V2 正反面，大面积金色人物与边框](Firefly_V2/Firefly_V2_preview.png)](Firefly_V2/Firefly_V2_preview.png) | [![V3 正反面，白发流萤、金色夜景与机械翼](Firefly_V3/Firefly_V3_preview.png)](Firefly_V3/Firefly_V3_preview.png) |
+| 人物、边框和标题大面积沉金 · **43.94%** | 人像改白，金色集中在夜景和机械翼 · **18.10%** |
 
-**按效果选**　想保留概念图的大面积金色，选 V2。喜欢白发流萤与金色城市的对比，选 V3。喜欢红莉栖参考项目的金色人像、白色背景线稿，选 V4。想减少沉金又保留金色脸部和指尖，选 V4S。V4S 是 V4 的分色方案，板形和尺寸没有改变。
+四版板形、孔槽和图案轮廓相同。配图由工程矢量轮廓合成，金属反光与油墨颜色以实物为准。图下百分比为双面沉金总面积占单面净板面积的估算值。
 
-净板面积约 4934.47 mm²，已扣除切角和孔槽。合计使用未舍入的正反面面积计算。若希望双面沉金之和低于单面净板面积的 20%，可选 V4S 或 V3。此处采用保守估算，未提交工厂核价，实际资格以[嘉立创活动规则](https://www.jlc.com/portal/server_guide_65083.html)及下单系统为准。
+## 沉金面积与分层资料
 
-<details>
-<summary>展开查看 V4S 正反面</summary>
+| 版本 | 正面 | 背面 | 合计 ÷ 单面净面积 | 资料 |
+| --- | ---: | ---: | ---: | --- |
+| [V4](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.0) | 19.26% | 18.36% | 37.62% | [图层与说明](Firefly_V4/) |
+| [V4S](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v4.0.1) | 14.20% | 4.60% | 18.79% | [图层与说明](Firefly_V4S/) |
+| [V2](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v2.0.0) | 31.35% | 12.59% | 43.94% | [图层与说明](Firefly_V2/) |
+| [V3](https://github.com/gucheng212/firefly-enig-pcb/releases/tag/v3.0.0) | 9.50% | 8.60% | 18.10% | [图层与说明](Firefly_V3/) |
 
-![V4S 工程回读预览](Firefly_V4S/Firefly_V4S_preview.png)
-
-</details>
+净板面积约 4934.47 mm²，已扣除切角和孔槽。合计使用未舍入的正反面面积计算。若希望双面沉金之和低于单面净板面积的 20%，可选 V4S 或 V3。优惠券资格以[嘉立创活动规则](https://www.jlc.com/portal/server_guide_65083.html)及下单系统实际核价为准。
 
 ## 查看与编辑
 
