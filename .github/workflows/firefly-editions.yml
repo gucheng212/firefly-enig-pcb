@@ -1,0 +1,59 @@
+name: Publish Firefly PCB editions
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/firefly-editions.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'gucheng212/firefly-enig-pcb' && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.before == '86e1df288902e30d5686060abf9f9646ef3eea93')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - name: Package the four directories at the verified design commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch --depth=1 https://github.com/gucheng212/firefly-enig-pcb.git 86e1df288902e30d5686060abf9f9646ef3eea93
+          git checkout -q --detach FETCH_HEAD
+          for v in V2 V3 V4 V4S; do
+            git archive --format=zip -o "Firefly_${v}_full.zip" HEAD "Firefly_$v/"
+            unzip -tq "Firefly_${v}_full.zip"
+          done
+          sha256sum Firefly_*/*.epro Firefly_*_full.zip
+      - name: Publish only missing editions, oldest first
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: gucheng212/firefly-enig-pcb
+        shell: bash
+        run: |
+          set -euo pipefail
+          commit=86e1df288902e30d5686060abf9f9646ef3eea93
+          publish() {
+            local v="$1" tag="$2" title="$3" desc="$4" front="$5" back="$6" total="$7" latest="$8"
+            local stem="Firefly_$v"
+            if gh release view "$tag" --json tagName >/dev/null 2>&1; then
+              echo "Already published: $tag"
+              return
+            fi
+            cat > notes.md <<EOF
+          $desc
+
+          **沉金面积估算**　正面 $front%，背面 $back%。双面沉金之和约为单面净板面积的 **$total%**。合计按未舍入数据计算，优惠券资格以实际核价为准。
+
+          - 下载 **$stem.epro** 导入嘉立创 EDA 专业版。**${stem}_full.zip** 含本版工程、分层图稿、板框 DXF、预览和校验资料。
+          - 板尺寸 50 × 100 mm，顶部有 18 × 2.8 mm 挂绳槽和两个 Ø2.8 mm 圆孔。打样前请复核 DRC、板框内槽、非金属化钻孔及工厂生产稿。
+          - [各版本对比与孔槽说明](https://github.com/gucheng212/firefly-enig-pcb/blob/$tag/README.md)
+
+          ![$v 正反面预览](https://raw.githubusercontent.com/gucheng212/firefly-enig-pcb/$tag/$stem/${stem}_preview.png)
+          EOF
+            gh release create "$tag" "$stem/$stem.epro" "${stem}_full.zip" --target "$commit" --title "$v · $title" --notes-file notes.md --latest="$latest"
+          }
+          publish V2 v2.0.0 '初版工程｜大面积沉金' '以第二版概念图为基础，人物、边框和标题大面积使用沉金，四版中金色面积最大。V1 仅有概念图，已保存在仓库根目录。' 31.35 12.59 43.94 false
+          publish V3 v3.0.0 '低沉金版｜白发流萤与金色夜景' '相比 V2，将大块头发、脸、手和边框改为白色丝印，发饰、萤火虫、夜景和电路翼保留金色。四版中沉金面积最小。' 9.50 8.60 18.10 false
+          publish V4 v4.0.0 '原项目配色版｜金色人像与战甲' '参考红莉栖原工程的配色。相比 V3，恢复流萤主发束、脸部与手部的金色，背景用白色丝印。背面增加萨姆头盔、肩甲与胸甲的金色面积。本版已在 EDA 原生 3D 及导出的板框、钻孔文件中核对孔槽。下单预览出现过大面积沉金费。' 19.26 18.36 37.62 false
+          publish V4S v4.0.1 '低沉金人像版｜保留金色脸部与电路翼' '沿用 V4 的板形、孔槽与线稿。保留脸部、刘海、手部、FIREFLY 字样及萤火虫的金色，将后发和大部分背甲改为白色丝印。背面以金色突出面罩、电路翼与徽标。' 14.20 4.60 18.79 true
