@@ -1,0 +1,15 @@
+{
+  "SP": {
+    "front_mm2": 610.2144,
+    "back_mm2": 337.9914,
+    "total_mm2": 948.2058,
+    "front_pct": 12.366367961969367,
+    "back_pct": 6.849602402665643,
+    "total_pct_one_net_face": 19.215970364635012,
+    "mean_pct_two_faces": 9.607985182317506
+  },
+  "net_face_mm2": 4934.4674351968915,
+  "identical_to_V4_outline_and_cutouts": true,
+  "headroom_to_20pct_mm2": 38.687687039378375,
+  "method": "Exposed copper from both sides divided by the net area of one side. Offline only, not a quote."
+}
