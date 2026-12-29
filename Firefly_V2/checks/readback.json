@@ -1,0 +1,139 @@
+{
+  "file": "Firefly_V2.epro",
+  "sha256": "413f372b384f3d84b92ce3499df886f07039b79131b6bcfa151524e4608e206e",
+  "zip_crc_ok": true,
+  "project_links_ok": true,
+  "pcb_schema_like_reference": true,
+  "outline_mm": [
+    [
+      1.5,
+      -0.0
+    ],
+    [
+      48.5,
+      -0.0
+    ],
+    [
+      50.0,
+      1.5
+    ],
+    [
+      50.0,
+      98.5
+    ],
+    [
+      48.5,
+      100.0
+    ],
+    [
+      1.5,
+      100.0
+    ],
+    [
+      0.0,
+      98.5
+    ],
+    [
+      0.0,
+      1.5
+    ],
+    [
+      1.5,
+      -0.0
+    ]
+  ],
+  "round_cutouts_x_y_radius_mm": [
+    [
+      4.1,
+      3.4,
+      1.4
+    ],
+    [
+      45.9,
+      3.4,
+      1.4
+    ]
+  ],
+  "slot_mm": [
+    15.999999999999998,
+    2.0,
+    34.0,
+    4.8
+  ],
+  "copper_matches_mask": true,
+  "layers": {
+    "F_Cu": {
+      "contours": 374,
+      "valid": true,
+      "area_mm2": 1546.9288,
+      "min_to_edge_mm": 0.64167,
+      "min_to_cutouts_mm": 0.33858,
+      "iou_vs_source_mask": 0.990948,
+      "mirror": 0,
+      "min_between_islands_mm": 0.11492
+    },
+    "F_Silkscreen": {
+      "contours": 100,
+      "valid": true,
+      "area_mm2": 265.1229,
+      "min_to_edge_mm": 1.55528,
+      "min_to_cutouts_mm": 1.60891,
+      "iou_vs_source_mask": 0.990744,
+      "mirror": 0,
+      "min_between_islands_mm": 0.11534
+    },
+    "F_Mask": {
+      "contours": 374,
+      "valid": true,
+      "area_mm2": 1546.9288,
+      "min_to_edge_mm": 0.64167,
+      "min_to_cutouts_mm": 0.33858,
+      "iou_vs_source_mask": 0.990948,
+      "mirror": 0,
+      "min_between_islands_mm": 0.11492
+    },
+    "B_Cu": {
+      "contours": 189,
+      "valid": true,
+      "area_mm2": 621.3442,
+      "min_to_edge_mm": 0.64167,
+      "min_to_cutouts_mm": 0.33858,
+      "iou_vs_source_mask": 0.9862,
+      "mirror": 1,
+      "min_between_islands_mm": 0.12248
+    },
+    "B_Silkscreen": {
+      "contours": 167,
+      "valid": true,
+      "area_mm2": 898.8693,
+      "min_to_edge_mm": 1.175,
+      "min_to_cutouts_mm": 1.60833,
+      "iou_vs_source_mask": 0.992534,
+      "mirror": 1,
+      "min_between_islands_mm": 0.11581
+    },
+    "B_Mask": {
+      "contours": 189,
+      "valid": true,
+      "area_mm2": 621.3442,
+      "min_to_edge_mm": 0.64167,
+      "min_to_cutouts_mm": 0.33858,
+      "iou_vs_source_mask": 0.9862,
+      "mirror": 1,
+      "min_between_islands_mm": 0.12248
+    }
+  },
+  "checks": {
+    "F": {
+      "silk_to_exposed_mm": 0.14517,
+      "silk_vs_gold_px": 0,
+      "outside_board_px": 0
+    },
+    "B": {
+      "silk_to_exposed_mm": 0.21667,
+      "silk_vs_gold_px": 0,
+      "outside_board_px": 0
+    }
+  },
+  "limitations": "Offline geometry only. No LCEDA client, native DRC, Gerber or fab validation. Top-view production layers, readable preview flips bottom once."
+}

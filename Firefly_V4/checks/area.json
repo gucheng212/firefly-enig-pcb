@@ -1,0 +1,52 @@
+{
+  "V2": {
+    "front_mm2": 1546.9288,
+    "back_mm2": 621.3442,
+    "total_mm2": 2168.273,
+    "front_pct": 31.349458078615843,
+    "back_pct": 12.591920164839584,
+    "total_pct_one_net_face": 43.94137824345543,
+    "mean_pct_two_faces": 21.970689121727716,
+    "bbox_front": 30.938575999999998,
+    "bbox_back": 12.426884
+  },
+  "V3": {
+    "front_mm2": 468.7761,
+    "back_mm2": 424.2863,
+    "total_mm2": 893.0624,
+    "front_pct": 9.500034322980493,
+    "back_pct": 8.598421320477726,
+    "total_pct_one_net_face": 18.098455643458223,
+    "mean_pct_two_faces": 9.049227821729112,
+    "bbox_front": 9.375522,
+    "bbox_back": 8.485726
+  },
+  "V4": {
+    "front_mm2": 950.5444,
+    "back_mm2": 905.8594,
+    "total_mm2": 1856.4038,
+    "front_pct": 19.26336352368839,
+    "back_pct": 18.357794673820866,
+    "total_pct_one_net_face": 37.62115819750925,
+    "mean_pct_two_faces": 18.810579098754626,
+    "bbox_front": 19.010888,
+    "bbox_back": 18.117188000000002
+  },
+  "reference_epro": {
+    "bbox_mm2": 4980.5169,
+    "areas_mm2": [
+      967.8033671847999,
+      908.6878460457491
+    ],
+    "bbox_pct": [
+      19.431785628210594,
+      18.244850168980435
+    ]
+  },
+  "net_face_mm2": 4934.4674351968915,
+  "limit_mm2": 986.8934870393783,
+  "same_outline_and_cutouts": true,
+  "all_v2_artwork_contours_preserved": true,
+  "source": "https://www.jlc.com/portal/server_guide_65083.html",
+  "note": "Percentages based on one net face unless marked bbox or mean. Offline measurement only, not a coupon approval."
+}

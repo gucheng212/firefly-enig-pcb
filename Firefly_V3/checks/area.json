@@ -1,0 +1,27 @@
+{
+  "V2": {
+    "front_mm2": 1546.9288,
+    "back_mm2": 621.3442,
+    "total_mm2": 2168.273,
+    "front_pct": 31.349458078615843,
+    "back_pct": 12.591920164839584,
+    "total_pct_one_net_face": 43.94137824345543,
+    "mean_pct_two_faces": 21.970689121727716
+  },
+  "V3": {
+    "front_mm2": 468.7761,
+    "back_mm2": 424.2863,
+    "total_mm2": 893.0624,
+    "front_pct": 9.500034322980493,
+    "back_pct": 8.598421320477726,
+    "total_pct_one_net_face": 18.098455643458223,
+    "mean_pct_two_faces": 9.049227821729112
+  },
+  "net_face_mm2": 4934.4674351968915,
+  "limit_mm2": 986.8934870393783,
+  "headroom_mm2": 93.8310870393783,
+  "same_outline_and_cutouts": true,
+  "all_v2_artwork_contours_preserved": true,
+  "source": "https://www.jlc.com/portal/server_guide_65083.html",
+  "note": "Conservative design metric: sum of both exposed copper areas / one net face. Offline measurement only, not a coupon approval."
+}

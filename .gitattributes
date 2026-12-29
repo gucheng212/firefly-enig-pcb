@@ -1,0 +1,4 @@
+* -text
+*.md text eol=lf
+*.epro binary
+*.png binary
